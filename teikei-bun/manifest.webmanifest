@@ -1,0 +1,39 @@
+{
+ "name": "My Common Phrases",
+ "short_name": "Phrases",
+ "description": "Tap to copy the sentences you use often. Free, no ads, no login, offline.",
+ "start_url": "/my-common-phrases/",
+ "display": "standalone",
+ "background_color": "#F5F6FF",
+ "theme_color": "#F5F6FF",
+ "lang": "en",
+ "scope": "/my-common-phrases/",
+ "id": "/my-common-phrases/",
+ "orientation": "portrait",
+ "icons": [
+  {
+   "src": "/my-common-phrases/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/my-common-phrases/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/my-common-phrases/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/my-common-phrases/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

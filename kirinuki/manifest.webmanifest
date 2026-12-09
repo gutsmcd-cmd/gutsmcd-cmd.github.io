@@ -1,0 +1,40 @@
+{
+ "name": "Cutout",
+ "short_name": "Cutout",
+ "description": "Remove backgrounds and build new pictures. 写真の背景を消して、組み合わせる。",
+ "start_url": "/cutout/",
+ "display": "standalone",
+ "background_color": "#16141f",
+ "theme_color": "#16141f",
+ "lang": "en",
+ "scope": "/cutout/",
+ "id": "/cutout/",
+ "dir": "ltr",
+ "orientation": "any",
+ "icons": [
+  {
+   "src": "/cutout/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/cutout/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/cutout/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/cutout/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

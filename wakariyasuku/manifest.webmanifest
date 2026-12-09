@@ -1,0 +1,49 @@
+{
+ "name": "Make It Clear",
+ "short_name": "Make It Clear",
+ "description": "Rewrite hard text in plain words, on your device.",
+ "start_url": "/make-it-clear/",
+ "display": "standalone",
+ "background_color": "#17323a",
+ "theme_color": "#17323a",
+ "lang": "en",
+ "scope": "/make-it-clear/",
+ "id": "/make-it-clear/",
+ "dir": "ltr",
+ "orientation": "portrait",
+ "share_target": {
+  "action": "./",
+  "method": "GET",
+  "params": {
+   "title": "title",
+   "text": "text",
+   "url": "url"
+  }
+ },
+ "icons": [
+  {
+   "src": "/make-it-clear/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/make-it-clear/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/make-it-clear/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/make-it-clear/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

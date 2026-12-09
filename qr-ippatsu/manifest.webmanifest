@@ -1,0 +1,39 @@
+{
+ "name": "QR Make & Scan",
+ "short_name": "QR Code",
+ "description": "Make and scan QR codes — free, no ads, no login, offline.",
+ "start_url": "/qr-make-and-scan/",
+ "display": "standalone",
+ "background_color": "#F4F7FF",
+ "theme_color": "#2F6FED",
+ "lang": "en",
+ "scope": "/qr-make-and-scan/",
+ "id": "/qr-make-and-scan/",
+ "orientation": "portrait",
+ "icons": [
+  {
+   "src": "/qr-make-and-scan/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/qr-make-and-scan/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/qr-make-and-scan/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/qr-make-and-scan/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

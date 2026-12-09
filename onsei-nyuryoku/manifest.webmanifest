@@ -1,0 +1,40 @@
+{
+ "name": "Voice Typing",
+ "short_name": "Voice Typing",
+ "description": "Speak and it turns into text. Recognition runs on this device, so it works with no signal. 話すと文字になります。端末の中で認識するので、電波がなくても使えます。",
+ "start_url": "/voice-typing/",
+ "display": "standalone",
+ "background_color": "#2a2140",
+ "theme_color": "#2a2140",
+ "lang": "en",
+ "scope": "/voice-typing/",
+ "id": "/voice-typing/",
+ "dir": "ltr",
+ "orientation": "portrait",
+ "icons": [
+  {
+   "src": "/voice-typing/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/voice-typing/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/voice-typing/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/voice-typing/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

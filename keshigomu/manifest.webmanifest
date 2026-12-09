@@ -1,0 +1,40 @@
+{
+ "name": "Eraser",
+ "short_name": "Eraser",
+ "description": "Brush over things in your photos to erase them. 写真の中のいらない物を、なぞって消す。",
+ "start_url": "/eraser/",
+ "display": "standalone",
+ "background_color": "#1a1d24",
+ "theme_color": "#1a1d24",
+ "lang": "en",
+ "scope": "/eraser/",
+ "id": "/eraser/",
+ "dir": "ltr",
+ "orientation": "any",
+ "icons": [
+  {
+   "src": "/eraser/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/eraser/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/eraser/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/eraser/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

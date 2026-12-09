@@ -1,0 +1,2 @@
+/* Page Translator moved to https://gutsmcd-cmd.github.io/page-translator/ — this loads the current script so old bookmarks keep working. */
+(function(d){var s=d.createElement('script');s.src='https://gutsmcd-cmd.github.io/page-translator/page-translator.js?'+Math.floor(Date.now()/36e5);s.onerror=function(){alert('Page Translator: this page blocks outside scripts. Please use the inline bookmark from https://gutsmcd-cmd.github.io/page-translator/')};(d.body||d.documentElement).appendChild(s)})(document);
